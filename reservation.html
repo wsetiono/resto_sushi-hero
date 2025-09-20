@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservasi - Sushi Hero</title>
+    <link rel="stylesheet" href="styles/global.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">Sushi Hero</a>
+                <nav>
+                    <ul class="nav">
+                        <li><a href="index.html">Beranda</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="reservation.html" class="active">Reservasi</a></li>
+                        <li><a href="loyalty.html">Poin Loyalitas</a></li>
+                        <li><a href="about.html">Tentang Kami</a></li>
+                        <li><a href="contact.html">Kontak</a></li>
+                    </ul>
+                </nav>
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Reservation Hero -->
+    <section class="hero" style="height: 60vh; background: var(--gradient-overlay), url('https://images.unsplash.com/photo-1514933651103-005eec06c04b?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80');">
+        <div class="hero-content">
+            <h1>Reservasi Meja</h1>
+            <p>Pesan meja Anda sekarang untuk pengalaman dining yang tak terlupakan</p>
+        </div>
+    </section>
+
+    <!-- Reservation Form -->
+    <section class="section">
+        <div class="container">
+            <div style="max-width: 800px; margin: 0 auto;">
+                <h2 class="section-title">Buat Reservasi</h2>
+                <form class="reservation-form" id="reservationForm">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="name">Nama Lengkap *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Nomor Telepon *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email">
+                    </div>
+
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="date">Tanggal *</label>
+                            <input type="date" id="date" name="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="time">Waktu *</label>
+                            <select id="time" name="time" required>
+                                <option value="">Pilih Waktu</option>
+                                <option value="11:00">11:00</option>
+                                <option value="11:30">11:30</option>
+                                <option value="12:00">12:00</option>
+                                <option value="12:30">12:30</option>
+                                <option value="13:00">13:00</option>
+                                <option value="13:30">13:30</option>
+                                <option value="14:00">14:00</option>
+                                <option value="14:30">14:30</option>
+                                <option value="15:00">15:00</option>
+                                <option value="18:00">18:00</option>
+                                <option value="18:30">18:30</option>
+                                <option value="19:00">19:00</option>
+                                <option value="19:30">19:30</option>
+                                <option value="20:00">20:00</option>
+                                <option value="20:30">20:30</option>
+                                <option value="21:00">21:00</option>
+                                <option value="21:30">21:30</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="guests">Jumlah Tamu *</label>
+                            <select id="guests" name="guests" required>
+                                <option value="">Pilih Jumlah</option>
+                                <option value="1">1 Orang</option>
+                                <option value="2">2 Orang</option>
+                                <option value="3">3 Orang</option>
+                                <option value="4">4 Orang</option>
+                                <option value="5">5 Orang</option>
+                                <option value="6">6 Orang</option>
+                                <option value="7">7 Orang</option>
+                                <option value="8">8 Orang</option>
+                                <option value="more">Lebih dari 8 orang</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="occasion">Acara Khusus</label>
+                            <select id="occasion" name="occasion">
+                                <option value="">Pilih Acara</option>
+                                <option value="birthday">Ulang Tahun</option>
+                                <option value="anniversary">Anniversary</option>
+                                <option value="business">Meeting Bisnis</option>
+                                <option value="date">Kencan</option>
+                                <option value="family">Keluarga</option>
+                                <option value="other">Lainnya</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="requests">Permintaan Khusus</label>
+                        <textarea id="requests" name="requests" rows="4" placeholder="Contoh: Alergi makanan, preferensi tempat duduk, dll."></textarea>
+                    </div>
+
+                    <div class="text-center">
+                        <button type="submit" class="cta-button">Buat Reservasi</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Info -->
+    <section class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Informasi Reservasi</h2>
+            <div class="menu-grid">
+                <div class="card">
+                    <div class="card-icon">⏰</div>
+                    <h3>Jam Operasional</h3>
+                    <p>Senin - Jumat: 11:00 - 22:00<br>Sabtu - Minggu: 10:00 - 23:00</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">📞</div>
+                    <h3>Konfirmasi</h3>
+                    <p>Kami akan menghubungi Anda dalam 1 jam untuk konfirmasi reservasi</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🎉</div>
+                    <h3>Acara Khusus</h3>
+                    <p>Tersedia paket khusus untuk ulang tahun, anniversary, dan acara spesial lainnya</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Sushi Hero</h3>
+                    <p>Restoran sushi terbaik di Indonesia dengan cita rasa autentik Jepang dan pelayanan terbaik.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Kontak</h3>
+                    <p><i class="fas fa-phone"></i> +62 21 1234 5678</p>
+                    <p><i class="fas fa-envelope"></i> info@sushihero.id</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Jl. Sudirman No. 123, Jakarta</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Jam Operasional</h3>
+                    <p>Senin - Jumat: 11:00 - 22:00</p>
+                    <p>Sabtu - Minggu: 10:00 - 23:00</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Ikuti Kami</h3>
+                    <p>
+                        <a href="#"><i class="fab fa-facebook"></i> Facebook</a><br>
+                        <a href="#"><i class="fab fa-instagram"></i> Instagram</a><br>
+                        <a href="#"><i class="fab fa-twitter"></i> Twitter</a>
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Sushi Hero. Semua hak dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/6281234567890?text=Halo%20Sushi%20Hero,%20saya%20ingin%20membuat%20reservasi" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="scripts/main.js"></script>
+    <script src="scripts/reservation.js"></script>
+</body>
+</html>

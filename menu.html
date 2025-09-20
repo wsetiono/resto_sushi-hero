@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Sushi Hero</title>
+    <link rel="stylesheet" href="styles/global.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">Sushi Hero</a>
+                <nav>
+                    <ul class="nav">
+                        <li><a href="index.html">Beranda</a></li>
+                        <li><a href="menu.html" class="active">Menu</a></li>
+                        <li><a href="reservation.html">Reservasi</a></li>
+                        <li><a href="loyalty.html">Poin Loyalitas</a></li>
+                        <li><a href="about.html">Tentang Kami</a></li>
+                        <li><a href="contact.html">Kontak</a></li>
+                    </ul>
+                </nav>
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Menu Hero -->
+    <section class="hero" style="height: 60vh; background: var(--gradient-overlay), url('https://images.unsplash.com/photo-1611143669185-af224c5e3252?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80');">
+        <div class="hero-content">
+            <h1>Menu Sushi Hero</h1>
+            <p>Jelajahi koleksi lengkap sushi dan makanan Jepang terbaik kami</p>
+        </div>
+    </section>
+
+    <!-- Menu Categories -->
+    <section class="section">
+        <div class="container">
+            <div class="text-center mb-3">
+                <button class="cta-button menu-filter active" data-category="all">Semua Menu</button>
+                <button class="cta-button menu-filter" data-category="sushi" style="background: var(--text-secondary); margin-left: 1rem;">Sushi</button>
+                <button class="cta-button menu-filter" data-category="sashimi" style="background: var(--text-secondary); margin-left: 1rem;">Sashimi</button>
+                <button class="cta-button menu-filter" data-category="roll" style="background: var(--text-secondary); margin-left: 1rem;">Roll</button>
+                <button class="cta-button menu-filter" data-category="appetizer" style="background: var(--text-secondary); margin-left: 1rem;">Appetizer</button>
+            </div>
+
+            <!-- Sushi Section -->
+            <div class="menu-category" data-category="sushi">
+                <h2 class="section-title">Sushi</h2>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <img src="https://images.unsplash.com/photo-1553621042-f6e147245754?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Tuna Nigiri">
+                        <div class="menu-item-content">
+                            <h3>Tuna Nigiri</h3>
+                            <p>Nigiri tuna segar dengan nasi sushi yang sempurna</p>
+                            <div class="price">Rp 75.000</div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Salmon Nigiri">
+                        <div class="menu-item-content">
+                            <h3>Salmon Nigiri</h3>
+                            <p>Nigiri salmon premium dengan tekstur lembut</p>
+                            <div class="price">Rp 70.000</div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="https://images.unsplash.com/photo-1617196034183-421b4917abd8?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Ebi Nigiri">
+                        <div class="menu-item-content">
+                            <h3>Ebi Nigiri</h3>
+                            <p>Nigiri udang yang dimasak dengan sempurna</p>
+                            <div class="price">Rp 60.000</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sashimi Section -->
+            <div class="menu-category" data-category="sashimi">
+                <h2 class="section-title">Sashimi</h2>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <img src="https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Salmon Sashimi">
+                        <div class="menu-item-content">
+                            <h3>Salmon Sashimi</h3>
+                            <p>Irisan salmon segar berkualitas premium</p>
+                            <div class="price">Rp 85.000</div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="https://images.unsplash.com/photo-1611143669185-af224c5e3252?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Tuna Sashimi">
+                        <div class="menu-item-content">
+                            <h3>Tuna Sashimi</h3>
+                            <p>Irisan tuna segar dengan kualitas terbaik</p>
+                            <div class="price">Rp 90.000</div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="https://images.unsplash.com/photo-1617196034796-73dfa7b1fd56?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Mixed Sashimi">
+                        <div class="menu-item-content">
+                            <h3>Mixed Sashimi</h3>
+                            <p>Kombinasi berbagai jenis sashimi pilihan</p>
+                            <div class="price">Rp 120.000</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Roll Section -->
+            <div class="menu-category" data-category="roll">
+                <h2 class="section-title">Roll</h2>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <img src="https://images.unsplash.com/photo-1617196034796-73dfa7b1fd56?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="California Roll">
+                        <div class="menu-item-content">
+                            <h3>California Roll</h3>
+                            <p>Roll klasik dengan kepiting, alpukat, dan mentimun</p>
+                            <div class="price">Rp 65.000</div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="https://images.unsplash.com/photo-1611143669185-af224c5e3252?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Spicy Tuna Roll">
+                        <div class="menu-item-content">
+                            <h3>Spicy Tuna Roll</h3>
+                            <p>Roll tuna pedas dengan mayo spesial</p>
+                            <div class="price">Rp 70.000</div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Dragon Roll">
+                        <div class="menu-item-content">
+                            <h3>Dragon Roll</h3>
+                            <p>Roll spesial dengan unagi dan alpukat</p>
+                            <div class="price">Rp 95.000</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Appetizer Section -->
+            <div class="menu-category" data-category="appetizer">
+                <h2 class="section-title">Appetizer</h2>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <img src="https://images.unsplash.com/photo-1617196034183-421b4917abd8?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Edamame">
+                        <div class="menu-item-content">
+                            <h3>Edamame</h3>
+                            <p>Kacang edamame rebus dengan garam laut</p>
+                            <div class="price">Rp 25.000</div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="https://images.unsplash.com/photo-1611143669185-af224c5e3252?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Gyoza">
+                        <div class="menu-item-content">
+                            <h3>Gyoza</h3>
+                            <p>Pangsit Jepang dengan isian daging dan sayuran</p>
+                            <div class="price">Rp 35.000</div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <img src="https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Miso Soup">
+                        <div class="menu-item-content">
+                            <h3>Miso Soup</h3>
+                            <p>Sup miso tradisional dengan tahu dan rumput laut</p>
+                            <div class="price">Rp 20.000</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Sushi Hero</h3>
+                    <p>Restoran sushi terbaik di Indonesia dengan cita rasa autentik Jepang dan pelayanan terbaik.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Kontak</h3>
+                    <p><i class="fas fa-phone"></i> +62 21 1234 5678</p>
+                    <p><i class="fas fa-envelope"></i> info@sushihero.id</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Jl. Sudirman No. 123, Jakarta</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Jam Operasional</h3>
+                    <p>Senin - Jumat: 11:00 - 22:00</p>
+                    <p>Sabtu - Minggu: 10:00 - 23:00</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Ikuti Kami</h3>
+                    <p>
+                        <a href="#"><i class="fab fa-facebook"></i> Facebook</a><br>
+                        <a href="#"><i class="fab fa-instagram"></i> Instagram</a><br>
+                        <a href="#"><i class="fab fa-twitter"></i> Twitter</a>
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Sushi Hero. Semua hak dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/6281234567890?text=Halo%20Sushi%20Hero,%20saya%20ingin%20bertanya%20tentang%20menu" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="scripts/main.js"></script>
+    <script src="scripts/menu.js"></script>
+</body>
+</html>
